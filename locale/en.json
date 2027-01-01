@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Repo favorites",
+    "description": "Adds a “Repo favorites” tab to the plugin manager page for saving GitHub repositories in groups. Search all of GitHub and save results into an existing group, add notes, sort by updated or added time, filter and fold groups, batch-edit (move groups, notes, delete), export JSON, and customize the refresh interval. Sign in with a GitHub Token to sync favorites to GitHub stars reliably: local favorites are pushed as stars, failed operations stay queued for retry, and local favorites are never dropped. Tracks Releases only: checks every 6 hours by default and never refreshes just because the page was opened; manual refresh is available. Data stays in this browser."
+  }
+}
